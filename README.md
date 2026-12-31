@@ -2,8 +2,6 @@
 
 *From the Inside* is a single-player adaptation of **Dots and Boxes** about the walls we build and the ivy that finds its way through. Built in Godot 4.8, the game puts you in control of the ivy as you try to open more bricks than your AI opponent seals.
 
-![From the Inside title screen in a moonlit garden](docs/title.jpg)
-
 The game builds on the [Dots and Boxes AI Agent](https://github.com/niloorh/Dots-and-Boxes-Agent). It adapts the original Python scoring algorithm to GDScript and introduces three progressively larger boards. Between rounds, short animated scenes follow the ivy as it climbs the wall.
 
 ## Gameplay
